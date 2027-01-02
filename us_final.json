@@ -1,57 +1,7 @@
 {
- "generated_at": 1798847882.8623693,
- "count": 357,
+ "generated_at": 1798907516.7396162,
+ "count": 353,
  "jobs": [
-  {
-   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
-   "company": "Nuro",
-   "title": "Embedded Software Engineer Intern",
-   "loc": "Mountain View, CA",
-   "age": 1,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
-   "company": "CNH Industrial",
-   "title": "Firmware Software Intern",
-   "loc": "Oak Brook, IL",
-   "age": 1,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "Python",
-    "embedded",
-    "firmware",
-    "MCU",
-    "CAN",
-    "Git"
-   ],
-   "gaps": [
-    "RTOS"
-   ]
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
-   "company": "Samsung Research America",
-   "title": "Information-Theoretic Foundations of On-Device Intelligence Intern",
-   "loc": "Plano, TX",
-   "age": 1,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "ML/PyTorch"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
   {
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488",
    "company": "IBM",
@@ -62,20 +12,6 @@
    "screen": "unread",
    "why": [],
    "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
-   "company": "Amazon Data Services, Inc.",
-   "title": "Cloud Hardware Development Engineer intern, Summer 2027",
-   "loc": "Seattle, Washington, USA",
-   "age": 1,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C"
-   ],
    "gaps": []
   },
   {
@@ -134,21 +70,66 @@
    ]
   },
   {
-   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238",
-   "company": "Archer Daniels Midland",
-   "title": "Power BI & Database Management Intern",
-   "loc": "Decatur, IL",
-   "age": 3,
+   "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+   "company": "Nuro",
+   "title": "Embedded Software Engineer Intern",
+   "loc": "Mountain View, CA",
+   "age": 2,
    "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "不提供簽證擔保",
-     "quote": "Work authorization: ADM is unable to provide work visa sponsorship for this position."
-    }
-   ],
+   "screen": "ok",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://join.cnh.com/job/Oak-Brook-Firmware-Software-Intern-IL-60521/1375614455/?ats=successfactors",
+   "company": "CNH Industrial",
+   "title": "Firmware Software Intern",
+   "loc": "Oak Brook, IL",
+   "age": 2,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
    "fit": [
-    "Python"
+    "C",
+    "Python",
+    "embedded",
+    "firmware",
+    "MCU",
+    "CAN",
+    "Git"
+   ],
+   "gaps": [
+    "RTOS"
+   ]
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
+   "company": "Samsung Research America",
+   "title": "Information-Theoretic Foundations of On-Device Intelligence Intern",
+   "loc": "Plano, TX",
+   "age": 2,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "ML/PyTorch"
+   ],
+   "gaps": [
+    "RF"
+   ]
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027",
+   "company": "Amazon Data Services, Inc.",
+   "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+   "loc": "Seattle, Washington, USA",
+   "age": 2,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
    ],
    "gaps": []
   },
@@ -177,293 +158,22 @@
    ]
   },
   {
-   "url": "https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Rapid Prototyping Electrical Engineer Co-op - Group",
-   "loc": "Lexington, MA",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "需要安全許可 (clearance)",
-     "quote": "All employees at Lincoln Laboratory are required to obtain and maintain a security clearance, which requires U.S."
-    }
-   ],
-   "fit": [
-    "embedded",
-    "PCB",
-    "KiCad/EDA"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
-   "company": "MIT Lincoln Laboratory",
-   "title": "Summer Research Program Intern - Embedded and AI Systems Group",
-   "loc": "Lexington, MA",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "需要安全許可 (clearance)",
-     "quote": "Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance."
-    }
-   ],
-   "fit": [
-    "C++",
-    "Python",
-    "embedded",
-    "ML/PyTorch",
-    "signals"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors",
-   "company": "Yazaki",
-   "title": "Electric Engineer Intern - Electronic Hardware",
-   "loc": "Canton, MI",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "PCB"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors",
-   "company": "Yazaki",
-   "title": "Electrical Engineer Intern - Electronic Hardware",
-   "loc": "Canton, MI",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "PCB"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb",
-   "company": "Ayar Labs",
-   "title": "Photonic Device Design Intern",
-   "loc": "San Jose, CA",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685",
-   "company": "Ayar Labs",
-   "title": "Optical Packaging Intern - Optical Validation & Statistical Analysis",
-   "loc": "San Jose, CA",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "Candidate should be actively pursuing a Master’s or PhD degree in Optical/Photonics Engineering, Electrical Engineering, or Applied Physics"
-    }
-   ],
-   "fit": [
-    "Python"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors",
-   "company": "Teradyne",
-   "title": "Mixed-Signal and Analog Circuit Design Engineer Intern",
-   "loc": "Agoura Hills, CA",
-   "age": 6,
+   "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25416&siteid=6007&PageType=JobDetails&jobid=3397238",
+   "company": "Archer Daniels Midland",
+   "title": "Power BI & Database Management Intern",
+   "loc": "Decatur, IL",
+   "age": 4,
    "lane": "embedded",
    "screen": "no",
    "why": [
     {
      "rule": "不提供簽證擔保",
-     "quote": "This position is not eligible for visa sponsorship."
+     "quote": "Work authorization: ADM is unable to provide work visa sponsorship for this position."
     }
    ],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "lab tools",
-    "Verilog/FPGA"
-   ],
-   "gaps": [
-    "Cadence/Synopsys",
-    "analog IC"
-   ]
-  },
-  {
-   "url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply",
-   "company": "Mitsubishi Electric Research Laboratories",
-   "title": "Radar/Sensor Reasoning Models Intern",
-   "loc": "Cambridge, MA",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply",
-   "company": "Mitsubishi Electric Research Laboratories",
-   "title": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
-   "loc": "Cambridge, MA",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371",
-   "company": "Rocketdyne",
-   "title": "Electrical Engineer Intern",
-   "loc": "Mason, OH",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
-   "company": "STMicroelectronics",
-   "title": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
-   "loc": "Carmel, IN",
-   "age": 6,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "embedded",
-    "MCU",
-    "UART/I2C/SPI",
-    "signals"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
-   "company": "Brady",
-   "title": "Embedded Firmware Engineer Intern",
-   "loc": "Lexington, KY",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
-   "company": "Siemens",
-   "title": "Physical Design & Product Engineering Intern - EDA",
-   "loc": "Santa Clara, CA",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
    "fit": [
     "Python"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
-   "company": "IBM",
-   "title": "Hardware and Systems Developer Intern",
-   "loc": "Austin, TX",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
-   "company": "Siemens",
-   "title": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
-   "loc": "Detroit, MI; Wilsonville, OR",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "不提供簽證擔保",
-     "quote": "Authorized to work in the United State s without the need for current or future sponsorship by the company"
-    }
-   ],
-   "fit": [
-    "PCB"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
-   "company": "IBM",
-   "title": "Power Firmware Developer Intern",
-   "loc": "Austin, TX; Rochester, MN",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
-   "company": "IBM",
-   "title": "AI-Native Hardware-Software Co-design Research Intern",
-   "loc": "San Jose, CA; Yorktown Heights, NY",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094",
-   "company": "IBM",
-   "title": "Hardware Developer Intern",
-   "loc": "Austin, TX",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901",
-   "company": "IBM",
-   "title": "Quantum Hardware EDA & Circuit Design Intern",
-   "loc": "Yorktown Heights, NY",
-   "age": 7,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -498,10 +208,195 @@
    "gaps": []
   },
   {
-   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
-   "company": "Evolve Technology",
-   "title": "Applied Scientist Intern - CV & Sensor Fusion",
-   "loc": "Waltham, MA",
+   "url": "https://careers.ll.mit.edu/job/Lexington-Rapid-Prototyping-Electrical-Engineer-Co-Op-(SpringSummer)-Group-07-77-MA-02420/1451381000/?ats=successfactors",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Rapid Prototyping Electrical Engineer Co-op - Group",
+   "loc": "Lexington, MA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "需要安全許可 (clearance)",
+     "quote": "All employees at Lincoln Laboratory are required to obtain and maintain a security clearance, which requires U.S."
+    }
+   ],
+   "fit": [
+    "embedded",
+    "PCB",
+    "KiCad/EDA"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors",
+   "company": "MIT Lincoln Laboratory",
+   "title": "Summer Research Program Intern - Embedded and AI Systems Group",
+   "loc": "Lexington, MA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "需要安全許可 (clearance)",
+     "quote": "Selected candidate will be subject to a pre-employment background investigation and must be able to obtain and maintain a Secret level DoD security clearance."
+    }
+   ],
+   "fit": [
+    "C++",
+    "Python",
+    "embedded",
+    "ML/PyTorch",
+    "signals"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors",
+   "company": "Yazaki",
+   "title": "Electric Engineer Intern - Electronic Hardware",
+   "loc": "Canton, MI",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "PCB"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors",
+   "company": "Yazaki",
+   "title": "Electrical Engineer Intern - Electronic Hardware",
+   "loc": "Canton, MI",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "PCB"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb",
+   "company": "Ayar Labs",
+   "title": "Photonic Device Design Intern",
+   "loc": "San Jose, CA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685",
+   "company": "Ayar Labs",
+   "title": "Optical Packaging Intern - Optical Validation & Statistical Analysis",
+   "loc": "San Jose, CA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限碩士/博士",
+     "quote": "Candidate should be actively pursuing a Master’s or PhD degree in Optical/Photonics Engineering, Electrical Engineering, or Applied Physics"
+    }
+   ],
+   "fit": [
+    "Python"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors",
+   "company": "Teradyne",
+   "title": "Mixed-Signal and Analog Circuit Design Engineer Intern",
+   "loc": "Agoura Hills, CA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "不提供簽證擔保",
+     "quote": "This position is not eligible for visa sponsorship."
+    }
+   ],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "lab tools",
+    "Verilog/FPGA"
+   ],
+   "gaps": [
+    "Cadence/Synopsys",
+    "analog IC"
+   ]
+  },
+  {
+   "url": "https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Radar/Sensor Reasoning Models Intern",
+   "loc": "Cambridge, MA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply",
+   "company": "Mitsubishi Electric Research Laboratories",
+   "title": "Human-Robot Interaction Based on Multimodal Scene Understanding Intern",
+   "loc": "Cambridge, MA",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371",
+   "company": "Rocketdyne",
+   "title": "Electrical Engineer Intern",
+   "loc": "Mason, OH",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637171891598",
+   "company": "STMicroelectronics",
+   "title": "Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development",
+   "loc": "Carmel, IN",
+   "age": 7,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "embedded",
+    "MCU",
+    "UART/I2C/SPI",
+    "signals"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
+   "company": "Brady",
+   "title": "Embedded Firmware Engineer Intern",
+   "loc": "Lexington, KY",
    "age": 8,
    "lane": "embedded",
    "screen": "unread",
@@ -510,56 +405,97 @@
    "gaps": []
   },
   {
-   "url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true",
-   "company": "Overview Energy",
-   "title": "Electrical Engineering Intern",
-   "loc": "Ashburn, VA",
-   "age": 9,
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
+   "company": "Siemens",
+   "title": "Physical Design & Product Engineering Intern - EDA",
+   "loc": "Santa Clara, CA",
+   "age": 8,
    "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "畢業時間不含 2028",
-     "quote": "seniors graduating in May 2027 are welcome to apply"
-    },
-    {
-     "rule": "ITAR / 出口管制",
-     "quote": "ITAR Requirements"
-    }
-   ],
+   "screen": "ok",
+   "why": [],
    "fit": [
-    "C",
-    "PCB",
-    "KiCad/EDA",
-    "lab tools"
+    "Python"
    ],
    "gaps": []
   },
   {
-   "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true",
-   "company": "Overview Energy",
-   "title": "Embedded Systems Intern",
-   "loc": "Ashburn, VA",
-   "age": 9,
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130110",
+   "company": "IBM",
+   "title": "Hardware and Systems Developer Intern",
+   "loc": "Austin, TX",
+   "age": 8,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/519896",
+   "company": "Siemens",
+   "title": "Cross-Domain Manufacturing Systems Engineering Intern - T&I",
+   "loc": "Detroit, MI; Wilsonville, OR",
+   "age": 8,
    "lane": "embedded",
    "screen": "no",
    "why": [
     {
-     "rule": "ITAR / 出口管制",
-     "quote": "ITAR Requirements"
+     "rule": "不提供簽證擔保",
+     "quote": "Authorized to work in the United State s without the need for current or future sponsorship by the company"
     }
    ],
    "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded",
-    "Git"
+    "PCB"
    ],
-   "gaps": [
-    "RTOS",
-    "Rust"
-   ]
+   "gaps": []
+  },
+  {
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130788",
+   "company": "IBM",
+   "title": "Power Firmware Developer Intern",
+   "loc": "Austin, TX; Rochester, MN",
+   "age": 8,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132725",
+   "company": "IBM",
+   "title": "AI-Native Hardware-Software Co-design Research Intern",
+   "loc": "San Jose, CA; Yorktown Heights, NY",
+   "age": 8,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094",
+   "company": "IBM",
+   "title": "Hardware Developer Intern",
+   "loc": "Austin, TX",
+   "age": 8,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901",
+   "company": "IBM",
+   "title": "Quantum Hardware EDA & Circuit Design Intern",
+   "loc": "Yorktown Heights, NY",
+   "age": 8,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
   },
   {
    "url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply",
@@ -574,111 +510,15 @@
    "gaps": []
   },
   {
-   "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
-   "company": "Seagate Technology",
-   "title": "Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling",
-   "loc": "United States",
-   "age": 10,
+   "url": "https://apply.workable.com/evolv-technology/j/D87892FB3B/apply",
+   "company": "Evolve Technology",
+   "title": "Applied Scientist Intern - CV & Sensor Fusion",
+   "loc": "Waltham, MA",
+   "age": 9,
    "lane": "embedded",
-   "screen": "ok",
+   "screen": "unread",
    "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "MCU"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors",
-   "company": "Seagate Technology",
-   "title": "Embedded Software Engineer Intern",
-   "loc": "Shakopee, MN; Longmont, CO",
-   "age": 10,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded"
-   ],
-   "gaps": [
-    "Rust"
-   ]
-  },
-  {
-   "url": "https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors",
-   "company": "Seagate Technology",
-   "title": "Hardware Engineering Design Intern",
-   "loc": "Shakopee, MN",
-   "age": 10,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors",
-   "company": "Seagate Technology",
-   "title": "Device Physics Intern",
-   "loc": "Bloomington, MN",
-   "age": 10,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "· Student pursuing a PhD degree in Electrical Engineering or Physics and must be enrolled in Fall 2027 classes."
-    }
-   ],
-   "fit": [
-    "Python",
-    "MCU"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
-   "company": "AeroVironment",
-   "title": "Software Engineering Intern - Underwater Robotics",
-   "loc": "Pottstown, PA",
-   "age": 10,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "ITAR / 出口管制",
-     "quote": "ITAR Requirement:"
-    }
-   ],
-   "fit": [
-    "C++",
-    "Python",
-    "embedded",
-    "Git"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true",
-   "company": "Collaborative Robotics",
-   "title": "Robotics Engineer Intern",
-   "loc": "Santa Clara, CA",
-   "age": 10,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "Arduino/RPi"
-   ],
+   "fit": [],
    "gaps": []
   },
   {
@@ -728,6 +568,58 @@
    ]
   },
   {
+   "url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true",
+   "company": "Overview Energy",
+   "title": "Electrical Engineering Intern",
+   "loc": "Ashburn, VA",
+   "age": 10,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "畢業時間不含 2028",
+     "quote": "seniors graduating in May 2027 are welcome to apply"
+    },
+    {
+     "rule": "ITAR / 出口管制",
+     "quote": "ITAR Requirements"
+    }
+   ],
+   "fit": [
+    "C",
+    "PCB",
+    "KiCad/EDA",
+    "lab tools"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true",
+   "company": "Overview Energy",
+   "title": "Embedded Systems Intern",
+   "loc": "Ashburn, VA",
+   "age": 10,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "ITAR / 出口管制",
+     "quote": "ITAR Requirements"
+    }
+   ],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded",
+    "Git"
+   ],
+   "gaps": [
+    "RTOS",
+    "Rust"
+   ]
+  },
+  {
    "url": "https://www.zipline.com/open-roles/7903889003?gh_jid=7903889003",
    "company": "Zipline",
    "title": "Controls Engineer Intern (Summer 2027)",
@@ -750,26 +642,6 @@
    "why": [],
    "fit": [],
    "gaps": []
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
-   "company": "Verkada",
-   "title": "Embedded Software Engineering Intern 2027",
-   "loc": "San Mateo, CA United States",
-   "age": 10,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "embedded",
-    "firmware",
-    "UART/I2C/SPI"
-   ],
-   "gaps": [
-    "Linux kernel/drivers"
-   ]
   },
   {
    "url": "https://lucidmotors.com/careers/search/5290937007?gh_jid=5290937007",
@@ -849,6 +721,27 @@
    ]
   },
   {
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/job/USA---Texas---Richardson/Systems-Engineering-Intern--Summer-2027-_JR-2604045",
+   "company": "GlobalFoundries",
+   "title": "Systems Engineering Intern (Summer 2027)",
+   "loc": "USA - Texas - Richardson",
+   "age": 10,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded",
+    "ML/PyTorch"
+   ],
+   "gaps": [
+    "RTOS",
+    "MATLAB/Simulink"
+   ]
+  },
+  {
    "url": "https://jobs.apple.com/en-us/details/200663981",
    "company": "Apple",
    "title": "Hardware Undergrad Engineering Internship",
@@ -906,15 +799,73 @@
    "gaps": []
   },
   {
-   "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
-   "company": "Motional",
-   "title": "Research Engineering Intern - Actions, Motion Planning",
-   "loc": "Boston, MA; Pittsburgh, PA",
+   "url": "https://seagatecareers.com/job/Bloomington-Summer-Intern-GPU-Accelerated-Atomistic-Magnetic-Modeling-(PhD)-MN/1460325700/?ats=successfactors",
+   "company": "Seagate Technology",
+   "title": "Summer Intern - GPU-Accelerated Atomistic Magnetic Modeling",
+   "loc": "United States",
    "age": 11,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
-   "fit": [],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "MCU"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-(Bachelor's-Level,-Summer-2027-Intern)-CO-80501/1440885900/?ats=successfactors",
+   "company": "Seagate Technology",
+   "title": "Embedded Software Engineer Intern",
+   "loc": "Shakopee, MN; Longmont, CO",
+   "age": 11,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded"
+   ],
+   "gaps": [
+    "Rust"
+   ]
+  },
+  {
+   "url": "https://seagatecareers.com/job/Shakopee-Hardware-Engineering-Design-Summer-Internship-MN/1447935400/?ats=successfactors",
+   "company": "Seagate Technology",
+   "title": "Hardware Engineering Design Intern",
+   "loc": "Shakopee, MN",
+   "age": 11,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://seagatecareers.com/job/Bloomington-Device-Physics-Summer-Intern-(PhD)-MN/1442391800/?ats=successfactors",
+   "company": "Seagate Technology",
+   "title": "Device Physics Intern",
+   "loc": "Bloomington, MN",
+   "age": 11,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限碩士/博士",
+     "quote": "· Student pursuing a PhD degree in Electrical Engineering or Physics and must be enrolled in Fall 2027 classes."
+    }
+   ],
+   "fit": [
+    "Python",
+    "MCU"
+   ],
    "gaps": []
   },
   {
@@ -932,11 +883,61 @@
    "gaps": []
   },
   {
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Pottstown-PA/Software-Engineering-Intern---Underwater-Robotics_8626",
+   "company": "AeroVironment",
+   "title": "Software Engineering Intern - Underwater Robotics",
+   "loc": "Pottstown, PA",
+   "age": 11,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "ITAR / 出口管制",
+     "quote": "ITAR Requirement:"
+    }
+   ],
+   "fit": [
+    "C++",
+    "Python",
+    "embedded",
+    "Git"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa/application?embed=true",
+   "company": "Collaborative Robotics",
+   "title": "Robotics Engineer Intern",
+   "loc": "Santa Clara, CA",
+   "age": 11,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "Python",
+    "Arduino/RPi"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://motional.com/open-positions/?gh_jid=8240164003#/8240164003",
+   "company": "Motional",
+   "title": "Research Engineering Intern - Actions, Motion Planning",
+   "loc": "Boston, MA; Pittsburgh, PA",
+   "age": 12,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Westerville-Ohio/Electrical-Engineering-Intern_JR_1079",
    "company": "DwyerOmega",
    "title": "Electrical Engineer Intern",
    "loc": "Westerville, OH",
-   "age": 12,
+   "age": 13,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -952,166 +953,6 @@
     "PCB"
    ],
    "gaps": []
-  },
-  {
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
-   "company": "SetPoint Medical",
-   "title": "Software/Firmware Engineer Intern/Co-op",
-   "loc": "Valencia, Santa Clarita, CA",
-   "age": 13,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "firmware"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
-   "company": "SetPoint Medical",
-   "title": "Systems Engineering Intern",
-   "loc": "Valencia, Santa Clarita, CA",
-   "age": 13,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python",
-    "lab tools"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279",
-   "company": "SetPoint Medical",
-   "title": "Electrical Engineering Intern/Co-op",
-   "loc": "Valencia, Santa Clarita, CA",
-   "age": 13,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "PCB",
-    "lab tools"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
-   "company": "Planet Labs",
-   "title": "Electrical Engineer Intern",
-   "loc": "SF",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "ITAR / 出口管制",
-     "quote": "EAR/ITAR Requirements:"
-    }
-   ],
-   "fit": [
-    "Python",
-    "embedded",
-    "MCU",
-    "PCB",
-    "KiCad/EDA",
-    "lab tools"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://www.tesla.com/careers/search/job/292512",
-   "company": "Tesla",
-   "title": "Mobile Applications Intern - Automated Diagnostics",
-   "loc": "Palo Alto, CA",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply",
-   "company": "Infleqtion",
-   "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
-   "loc": "Madison, WI; Chicago, IL; Louisville, CO",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply",
-   "company": "Infleqtion",
-   "title": "Embedded Systems Intern - Distributed Online Decoders",
-   "loc": "Madison, WI; Chicago, IL; Louisville, CO",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
-   "company": "Infleqtion",
-   "title": "Embedded Systems Intern - Time-Sensitive Networks",
-   "loc": "Madison, WI; Chicago, IL; Louisville, CO",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
-   "company": "Moog",
-   "title": "Design Engineer Intern - Embedded Systems",
-   "loc": "Blacksburg, VA",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true",
-   "company": "Apex",
-   "title": "Software Engineering Intern - FPGA",
-   "loc": "LA",
-   "age": 14,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "ITAR / 出口管制",
-     "quote": "ITAR Requirements"
-    },
-    {
-     "rule": "限美國公民/綠卡/US person",
-     "quote": "citizen or national, a lawful permanent resident (green card holder), a refugee admitted under 8 U.S.C."
-    }
-   ],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded",
-    "lab tools",
-    "Verilog/FPGA"
-   ],
-   "gaps": [
-    "SystemVerilog/UVM"
-   ]
   },
   {
    "url": "https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009",
@@ -1137,36 +978,49 @@
    "gaps": []
   },
   {
-   "url": "https://www.tesla.com/careers/search/job/289496",
-   "company": "Tesla",
-   "title": "Embedded Software Engineer Intern - Silicon Development",
-   "loc": "Palo Alto, CA",
-   "age": 15,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+   "company": "SetPoint Medical",
+   "title": "Software/Firmware Engineer Intern/Co-op",
+   "loc": "Valencia, Santa Clarita, CA",
+   "age": 14,
    "lane": "embedded",
-   "screen": "unread",
+   "screen": "ok",
    "why": [],
-   "fit": [],
+   "fit": [
+    "firmware"
+   ],
    "gaps": []
   },
   {
-   "url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
-   "company": "Skyworks",
-   "title": "Analog Mixed-Signal Integrated Circuit Design Intern",
-   "loc": "Hillsboro, OR",
-   "age": 15,
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746293",
+   "company": "SetPoint Medical",
+   "title": "Systems Engineering Intern",
+   "loc": "Valencia, Santa Clarita, CA",
+   "age": 14,
    "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "You should be enrolled in a graduate degree program (Master or PhD) with a focus on the design of integrated circuits."
-    }
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python",
+    "lab tools"
    ],
-   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746279",
+   "company": "SetPoint Medical",
+   "title": "Electrical Engineering Intern/Co-op",
+   "loc": "Valencia, Santa Clarita, CA",
+   "age": 14,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "PCB",
+    "lab tools"
+   ],
    "gaps": [
-    "Cadence/Synopsys",
-    "RF",
-    "analog IC"
+    "RF"
    ]
   },
   {
@@ -1191,6 +1045,30 @@
    ]
   },
   {
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+   "company": "Planet Labs",
+   "title": "Electrical Engineer Intern",
+   "loc": "SF",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "ITAR / 出口管制",
+     "quote": "EAR/ITAR Requirements:"
+    }
+   ],
+   "fit": [
+    "Python",
+    "embedded",
+    "MCU",
+    "PCB",
+    "KiCad/EDA",
+    "lab tools"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://taec.applytojob.com/apply/bq2Tfkz4N4/5058-Firmware-Engineer-Intern",
    "company": "Toshiba America Electronic Components",
    "title": "Firmware Engineer Intern",
@@ -1205,6 +1083,102 @@
     "firmware"
    ],
    "gaps": []
+  },
+  {
+   "url": "https://www.tesla.com/careers/search/job/292512",
+   "company": "Tesla",
+   "title": "Mobile Applications Intern - Automated Diagnostics",
+   "loc": "Palo Alto, CA",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://apply.workable.com/infleqtion/j/588EF5FDD7/apply",
+   "company": "Infleqtion",
+   "title": "Embedded Systems Intern - Hardware Acceleration for QEC",
+   "loc": "Madison, WI; Chicago, IL; Louisville, CO",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://apply.workable.com/infleqtion/j/27D1E1EC6A/apply",
+   "company": "Infleqtion",
+   "title": "Embedded Systems Intern - Distributed Online Decoders",
+   "loc": "Madison, WI; Chicago, IL; Louisville, CO",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://apply.workable.com/infleqtion/j/08C5925B21/apply",
+   "company": "Infleqtion",
+   "title": "Embedded Systems Intern - Time-Sensitive Networks",
+   "loc": "Madison, WI; Chicago, IL; Louisville, CO",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
+   "company": "Moog",
+   "title": "Design Engineer Intern - Embedded Systems",
+   "loc": "Blacksburg, VA",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded",
+    "Verilog/FPGA"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064/application?embed=true",
+   "company": "Apex",
+   "title": "Software Engineering Intern - FPGA",
+   "loc": "LA",
+   "age": 15,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "ITAR / 出口管制",
+     "quote": "ITAR Requirements"
+    },
+    {
+     "rule": "限美國公民/綠卡/US person",
+     "quote": "citizen or national, a lawful permanent resident (green card holder), a refugee admitted under 8 U.S.C."
+    }
+   ],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded",
+    "lab tools",
+    "Verilog/FPGA"
+   ],
+   "gaps": [
+    "SystemVerilog/UVM"
+   ]
   },
   {
    "url": "https://nuro.ai/careersitem?gh_jid=8470421&utm_source=zapply",
@@ -1436,18 +1410,6 @@
    "gaps": []
   },
   {
-   "url": "https://www.tesla.com/careers/search/job/291226?utm_source=zapply",
-   "company": "Tesla",
-   "title": "Internship, Robotics Electronic Design Engineer, Optimus (Summer 2027)",
-   "loc": "Palo Alto, CA, United States",
-   "age": 15,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
    "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002?utm_source=zapply",
    "company": "Samsung Research America Internship",
    "title": "2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence",
@@ -1481,60 +1443,6 @@
    ]
   },
   {
-   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291",
-   "company": "onsemi",
-   "title": "Semiconductor Device Engineering Intern",
-   "loc": "Scottsdale, AZ",
-   "age": 16,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "This position is specifically looking for someone who will be enrolled in a Master's degree program in Electrical Engineering, Microelectronics, Semiconductor Engineering, Physics, or a related field."
-    }
-   ],
-   "fit": [],
-   "gaps": [
-    "Cadence/Synopsys",
-    "RF"
-   ]
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true",
-   "company": "Collaborative Robotics",
-   "title": "Software Engineer Intern - Agentic Robotics",
-   "loc": "Santa Clara, CA",
-   "age": 16,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "ML/PyTorch",
-    "Git"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
-   "company": "Collaborative Robotics",
-   "title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
-   "loc": "Santa Clara, CA",
-   "age": 16,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "ML/PyTorch",
-    "Git"
-   ],
-   "gaps": []
-  },
-  {
    "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006",
    "company": "Figure",
    "title": "Embedded Software Engineer Intern",
@@ -1555,48 +1463,90 @@
    ]
   },
   {
-   "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true",
-   "company": "Skydio",
-   "title": "Camera Systems Engineering Intern",
-   "loc": "San Mateo, CA",
-   "age": 17,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
-   "company": "Celestica",
-   "title": "Student Intern - Software & Hardware Engineer",
-   "loc": "Austin, TX",
-   "age": 17,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "embedded",
-    "UART/I2C/SPI"
-   ],
-   "gaps": [
-    "Linux kernel/drivers"
-   ]
-  },
-  {
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195",
-   "company": "ASML",
-   "title": "Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence",
-   "loc": "Austin, TX",
-   "age": 17,
+   "url": "https://www.tesla.com/careers/search/job/289496",
+   "company": "Tesla",
+   "title": "Embedded Software Engineer Intern - Silicon Development",
+   "loc": "Palo Alto, CA",
+   "age": 16,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
    "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
+   "company": "Skyworks",
+   "title": "Analog Mixed-Signal Integrated Circuit Design Intern",
+   "loc": "Hillsboro, OR",
+   "age": 16,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限碩士/博士",
+     "quote": "You should be enrolled in a graduate degree program (Master or PhD) with a focus on the design of integrated circuits."
+    }
+   ],
+   "fit": [],
+   "gaps": [
+    "Cadence/Synopsys",
+    "RF",
+    "analog IC"
+   ]
+  },
+  {
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291",
+   "company": "onsemi",
+   "title": "Semiconductor Device Engineering Intern",
+   "loc": "Scottsdale, AZ",
+   "age": 17,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限碩士/博士",
+     "quote": "This position is specifically looking for someone who will be enrolled in a Master's degree program in Electrical Engineering, Microelectronics, Semiconductor Engineering, Physics, or a related field."
+    }
+   ],
+   "fit": [],
+   "gaps": [
+    "Cadence/Synopsys",
+    "RF"
+   ]
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5/application?embed=true",
+   "company": "Collaborative Robotics",
+   "title": "Software Engineer Intern - Agentic Robotics",
+   "loc": "Santa Clara, CA",
+   "age": 17,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "Python",
+    "ML/PyTorch",
+    "Git"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true",
+   "company": "Collaborative Robotics",
+   "title": "Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics",
+   "loc": "Santa Clara, CA",
+   "age": 17,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "Python",
+    "ML/PyTorch",
+    "Git"
+   ],
    "gaps": []
   },
   {
@@ -1661,11 +1611,56 @@
    ]
   },
   {
+   "url": "https://jobs.ashbyhq.com/skydio/d0434556-f668-45f5-a20f-8cebc9565a52/application?embed=true",
+   "company": "Skydio",
+   "title": "Camera Systems Engineering Intern",
+   "loc": "San Mateo, CA",
+   "age": 18,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.celestica.com/job/Austin-Student-Intern,-Software-&-Hardware-Engineer-TX-73301/1450863433/?ats=successfactors",
+   "company": "Celestica",
+   "title": "Student Intern - Software & Hardware Engineer",
+   "loc": "Austin, TX",
+   "age": 18,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "embedded",
+    "UART/I2C/SPI"
+   ],
+   "gaps": [
+    "Linux kernel/drivers"
+   ]
+  },
+  {
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195",
+   "company": "ASML",
+   "title": "Diagnostics and Data Intelligence Intern - Diagnostics and Data Intelligence",
+   "loc": "Austin, TX",
+   "age": 18,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027",
    "company": "Annapurna Labs (U.S.) Inc.",
    "title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
    "loc": "Austin, Texas, USA",
-   "age": 18,
+   "age": 19,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -1673,69 +1668,6 @@
     "C"
    ],
    "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true",
-   "company": "Terranova",
-   "title": "Controls/Robotics Intern",
-   "loc": "Berkeley, CA",
-   "age": 20,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "embedded",
-    "firmware",
-    "PCB",
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true",
-   "company": "Terranova",
-   "title": "Embedded Systems Engineer Intern - Summer 2027",
-   "loc": "Berkeley, CA",
-   "age": 20,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded",
-    "firmware",
-    "CAN",
-    "UART/I2C/SPI",
-    "PCB",
-    "KiCad/EDA"
-   ],
-   "gaps": [
-    "RTOS"
-   ]
-  },
-  {
-   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317",
-   "company": "Ralliant",
-   "title": "Silicon Photonics Engineer Intern",
-   "loc": "Beaverton, OR",
-   "age": 21,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python",
-    "PCB",
-    "lab tools",
-    "signals"
-   ],
-   "gaps": [
-    "RF",
-    "LabVIEW"
-   ]
   },
   {
    "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980583002",
@@ -1774,30 +1706,47 @@
    "gaps": []
   },
   {
-   "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
-   "company": "Amazon.com Services LLC",
-   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
-   "loc": "Redmond, Washington, USA",
+   "url": "https://jobs.ashbyhq.com/terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656/application?embed=true",
+   "company": "Terranova",
+   "title": "Controls/Robotics Intern",
+   "loc": "Berkeley, CA",
    "age": 21,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
-    "C"
+    "C++",
+    "Python",
+    "embedded",
+    "firmware",
+    "PCB",
+    "ML/PyTorch"
    ],
    "gaps": []
   },
   {
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
-   "company": "Motorola Solutions",
-   "title": "Embedded Software Intern",
-   "loc": "Schaumburg, IL",
-   "age": 22,
+   "url": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true",
+   "company": "Terranova",
+   "title": "Embedded Systems Engineer Intern - Summer 2027",
+   "loc": "Berkeley, CA",
+   "age": 21,
    "lane": "embedded",
-   "screen": "unread",
+   "screen": "ok",
    "why": [],
-   "fit": [],
-   "gaps": []
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded",
+    "firmware",
+    "CAN",
+    "UART/I2C/SPI",
+    "PCB",
+    "KiCad/EDA"
+   ],
+   "gaps": [
+    "RTOS"
+   ]
   },
   {
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557132582",
@@ -1813,18 +1762,6 @@
     "Python",
     "ML/PyTorch"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883",
-   "company": "ABB",
-   "title": "Computer Engineering Intern",
-   "loc": "Greenville, SC",
-   "age": 22,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -1856,95 +1793,57 @@
    "gaps": []
   },
   {
-   "url": "https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us",
-   "company": "Schneider Electric",
-   "title": "Electrical Engineer Intern",
-   "loc": "Cedar Rapids, IA",
-   "age": 23,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
-   "company": "Schneider Electric",
-   "title": "Firmware/Software Engineer Intern",
-   "loc": "Cedar Rapids, IA",
-   "age": 23,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1",
-   "company": "KLA",
-   "title": "Systems Engineering Intern",
-   "loc": "Milpitas, CA",
-   "age": 23,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394",
-   "company": "ASML",
-   "title": "Optical Sensor Researcher Intern",
-   "loc": "Wilton, CT",
-   "age": 23,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024",
-   "company": "Crane Co.",
-   "title": "Test Engineer Intern",
-   "loc": "Lynnwood, WA",
-   "age": 23,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us",
-   "company": "Noblis",
-   "title": "Computer Hardware Integration Intern",
-   "loc": "Virginia Beach, VA; San Diego, CA",
-   "age": 24,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
-   "company": "Banner Engineering",
-   "title": "Electrical Engineer Intern",
-   "loc": "Plymouth, MN",
-   "age": 24,
+   "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11317",
+   "company": "Ralliant",
+   "title": "Silicon Photonics Engineer Intern",
+   "loc": "Beaverton, OR",
+   "age": 22,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
+   "fit": [
+    "Python",
+    "PCB",
+    "lab tools",
+    "signals"
+   ],
+   "gaps": [
+    "RF",
+    "LabVIEW"
+   ]
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+   "company": "Amazon.com Services LLC",
+   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+   "loc": "Redmond, Washington, USA",
+   "age": 22,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Summer-Intern---Embedded-Software_R71553",
+   "company": "Motorola Solutions",
+   "title": "Embedded Software Intern",
+   "loc": "Schaumburg, IL",
+   "age": 23,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
    "fit": [],
    "gaps": []
   },
   {
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
-   "company": "Boston Dynamics",
-   "title": "Compute Electrical Engineer Co-op",
-   "loc": "Waltham, MA",
-   "age": 24,
+   "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Greenville-South-Carolina-United-States-of-America/Computer-Engineering-Intern---Summer-2027_JR00048883",
+   "company": "ABB",
+   "title": "Computer Engineering Intern",
+   "loc": "Greenville, SC",
+   "age": 23,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -1985,33 +1884,11 @@
    "gaps": []
   },
   {
-   "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
-   "company": "Echodyne",
-   "title": "Radar Verification & Flight Test Intern",
-   "loc": "Kirkland, WA",
+   "url": "https://se.jibeapply.com/jobs/145215?icims=1&lang=en-us",
+   "company": "Schneider Electric",
+   "title": "Electrical Engineer Intern",
+   "loc": "Cedar Rapids, IA",
    "age": 24,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限美國公民/綠卡/US person",
-     "quote": "Citizen or green card holder, or have asylum/refugee status in the U.S."
-    }
-   ],
-   "fit": [
-    "Python",
-    "signals"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
-  {
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1",
-   "company": "Marvell",
-   "title": "RTL Design Intern",
-   "loc": "Santa Clara, CA",
-   "age": 25,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2019,11 +1896,47 @@
    "gaps": []
   },
   {
-   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1",
+   "url": "https://se.jibeapply.com/jobs/145214?icims=1&lang=en-us",
+   "company": "Schneider Electric",
+   "title": "Firmware/Software Engineer Intern",
+   "loc": "Cedar Rapids, IA",
+   "age": 24,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1",
    "company": "KLA",
-   "title": "Electrical Engineer Intern",
+   "title": "Systems Engineering Intern",
    "loc": "Milpitas, CA",
-   "age": 25,
+   "age": 24,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Sensor-Researcher_J-00358394",
+   "company": "ASML",
+   "title": "Optical Sensor Researcher Intern",
+   "loc": "Wilton, CT",
+   "age": 24,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Lynnwood-Washington/Test-Engineering-Intern_JR103024",
+   "company": "Crane Co.",
+   "title": "Test Engineer Intern",
+   "loc": "Lynnwood, WA",
+   "age": 24,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2091,9 +2004,33 @@
    ]
   },
   {
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+   "url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us",
+   "company": "Noblis",
+   "title": "Computer Hardware Integration Intern",
+   "loc": "Virginia Beach, VA; San Diego, CA",
+   "age": 25,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2",
+   "company": "Banner Engineering",
+   "title": "Electrical Engineer Intern",
+   "loc": "Plymouth, MN",
+   "age": 25,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Compute-Electrical-Engineer-Co-Op_R3488",
    "company": "Boston Dynamics",
-   "title": "Platform Electrical Engineer Co-op",
+   "title": "Compute Electrical Engineer Co-op",
    "loc": "Waltham, MA",
    "age": 25,
    "lane": "embedded",
@@ -2103,11 +2040,57 @@
    "gaps": []
   },
   {
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
-   "company": "ASML",
-   "title": "Electrical Connectivity Design Engineering Intern - Electronics Development",
-   "loc": "Wilton, CT",
-   "age": 28,
+   "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
+   "company": "Echodyne",
+   "title": "Radar Verification & Flight Test Intern",
+   "loc": "Kirkland, WA",
+   "age": 25,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限美國公民/綠卡/US person",
+     "quote": "Citizen or green card holder, or have asylum/refugee status in the U.S."
+    }
+   ],
+   "fit": [
+    "Python",
+    "signals"
+   ],
+   "gaps": [
+    "RF"
+   ]
+  },
+  {
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/RTL-Design-Intern--BS---Summer-2027_2604006-1",
+   "company": "Marvell",
+   "title": "RTL Design Intern",
+   "loc": "Santa Clara, CA",
+   "age": 26,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Electrical-Engineering-Intern_2643759-1",
+   "company": "KLA",
+   "title": "Electrical Engineer Intern",
+   "loc": "Milpitas, CA",
+   "age": 26,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+   "company": "Boston Dynamics",
+   "title": "Platform Electrical Engineer Co-op",
+   "loc": "Waltham, MA",
+   "age": 26,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2129,18 +2112,6 @@
    "gaps": [
     "RF"
    ]
-  },
-  {
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
-   "company": "Applied Materials",
-   "title": "Systems Engineering Intern - Optics",
-   "loc": "Santa Clara, CA",
-   "age": 28,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
   },
   {
    "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
@@ -2179,11 +2150,35 @@
    "gaps": []
   },
   {
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
+   "company": "ASML",
+   "title": "Electrical Connectivity Design Engineering Intern - Electronics Development",
+   "loc": "Wilton, CT",
+   "age": 29,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+   "company": "Applied Materials",
+   "title": "Systems Engineering Intern - Optics",
+   "loc": "Santa Clara, CA",
+   "age": 29,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us",
    "company": "First Citizens BancShares",
    "title": "Model Risk/Validation Intern - Model Risk Management/Validation",
    "loc": "Raleigh, NC",
-   "age": 29,
+   "age": 30,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2195,7 +2190,7 @@
    "company": "Marvell",
    "title": "Hardware & Design Verification Intern",
    "loc": "Santa Clara, CA",
-   "age": 29,
+   "age": 30,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2207,7 +2202,7 @@
    "company": "Jabil",
    "title": "Software Engineer Intern - Power Electronics",
    "loc": "St. Petersburg, FL",
-   "age": 29,
+   "age": 30,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -2224,89 +2219,12 @@
    "company": "Amazon.com Services LLC",
    "title": "Robotics - System Admin Engineer Intern 2027",
    "loc": "Austin, Texas, USA",
-   "age": 29,
+   "age": 30,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
     "C"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://www.tesla.com/careers/search/job/291556",
-   "company": "Tesla",
-   "title": "Hardware Validation Engineer Intern - Optimus",
-   "loc": "Palo Alto, CA",
-   "age": 30,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://www.tesla.com/careers/search/job/291555",
-   "company": "Tesla",
-   "title": "Test Engineer Intern - Vehicle Engineering",
-   "loc": "Palo Alto, CA; Fremont, CA; California",
-   "age": 30,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true",
-   "company": "Rivet Industries",
-   "title": "Hardware Engineer Intern",
-   "loc": "San Jose, CA; Bellevue, WA",
-   "age": 30,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "不提供簽證擔保",
-     "quote": "This position is not eligible for visa sponsorship."
-    }
-   ],
-   "fit": [
-    "C"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true",
-   "company": "Sygaldry Technologies",
-   "title": "Quantum Hardware Intern",
-   "loc": "Ann Arbor, MI",
-   "age": 30,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432",
-   "company": "Boston Dynamics",
-   "title": "Electrical Engineer Co-op",
-   "loc": "Waltham, MA",
-   "age": 30,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python",
-    "MCU",
-    "PCB",
-    "KiCad/EDA",
-    "lab tools"
    ],
    "gaps": []
   },
@@ -2334,6 +2252,83 @@
    "screen": "unread",
    "why": [],
    "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://www.tesla.com/careers/search/job/291556",
+   "company": "Tesla",
+   "title": "Hardware Validation Engineer Intern - Optimus",
+   "loc": "Palo Alto, CA",
+   "age": 31,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://www.tesla.com/careers/search/job/291555",
+   "company": "Tesla",
+   "title": "Test Engineer Intern - Vehicle Engineering",
+   "loc": "Palo Alto, CA; Fremont, CA; California",
+   "age": 31,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true",
+   "company": "Rivet Industries",
+   "title": "Hardware Engineer Intern",
+   "loc": "San Jose, CA; Bellevue, WA",
+   "age": 31,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "不提供簽證擔保",
+     "quote": "This position is not eligible for visa sponsorship."
+    }
+   ],
+   "fit": [
+    "C"
+   ],
+   "gaps": [
+    "RF"
+   ]
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/sygaldry-technologies/005a422d-62ec-401a-af19-3c84db2909b7/application?embed=true",
+   "company": "Sygaldry Technologies",
+   "title": "Quantum Hardware Intern",
+   "loc": "Ann Arbor, MI",
+   "age": 31,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Electrical-Engineer-Co-Op_R3432",
+   "company": "Boston Dynamics",
+   "title": "Electrical Engineer Co-op",
+   "loc": "Waltham, MA",
+   "age": 31,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python",
+    "MCU",
+    "PCB",
+    "KiCad/EDA",
+    "lab tools"
+   ],
    "gaps": []
   },
   {
@@ -2372,7 +2367,7 @@
    "company": "NVIDIA",
    "title": "Hardware Applications Engineer Intern - Physical AI",
    "loc": "Santa Clara, CA",
-   "age": 32,
+   "age": 33,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2420,40 +2415,6 @@
    "gaps": []
   },
   {
-   "url": "https://www.tesla.com/careers/search/job/291226",
-   "company": "Tesla",
-   "title": "Robotics Electronic Design Engineer Intern",
-   "loc": "Palo Alto, CA",
-   "age": 37,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006",
-   "company": "SharkNinja",
-   "title": "Firmware Engineer Intern - Advanced Development",
-   "loc": "Needham, MA",
-   "age": 38,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "embedded",
-    "firmware",
-    "MCU",
-    "UART/I2C/SPI",
-    "lab tools",
-    "Arduino/RPi"
-   ],
-   "gaps": [
-    "RTOS"
-   ]
-  },
-  {
    "url": "https://boards.greenhouse.io/lightmatter/jobs/5493962008",
    "company": "Lightmatter",
    "title": "Design Verification Intern",
@@ -2478,6 +2439,18 @@
    ]
   },
   {
+   "url": "https://www.tesla.com/careers/search/job/291226",
+   "company": "Tesla",
+   "title": "Robotics Electronic Design Engineer Intern",
+   "loc": "Palo Alto, CA",
+   "age": 38,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/1948",
    "company": "Legrand",
    "title": "Electrical Engineer Intern",
@@ -2495,11 +2468,33 @@
    "gaps": []
   },
   {
+   "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721682006",
+   "company": "SharkNinja",
+   "title": "Firmware Engineer Intern - Advanced Development",
+   "loc": "Needham, MA",
+   "age": 39,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "embedded",
+    "firmware",
+    "MCU",
+    "UART/I2C/SPI",
+    "lab tools",
+    "Arduino/RPi"
+   ],
+   "gaps": [
+    "RTOS"
+   ]
+  },
+  {
    "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00358102",
    "company": "ASML",
    "title": "Electrical Engineer Intern",
    "loc": "Wilton, CT",
-   "age": 39,
+   "age": 40,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2511,7 +2506,7 @@
    "company": "HP Inc.",
    "title": "Personal Systems Engineering Intern",
    "loc": "Spring, TX",
-   "age": 39,
+   "age": 40,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2523,7 +2518,7 @@
    "company": "HP Inc.",
    "title": "Personal Systems Engineer Intern",
    "loc": "Spring, TX",
-   "age": 39,
+   "age": 40,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2535,27 +2530,12 @@
    "company": "Etched",
    "title": "Signal Integrity and Power Integrity Intern",
    "loc": "San Jose, CA",
-   "age": 41,
+   "age": 42,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
     "PCB"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply",
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Generalist Robot Learning",
-   "loc": "Los Altos, CA",
-   "age": 43,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python",
-    "ML/PyTorch"
    ],
    "gaps": []
   },
@@ -2640,6 +2620,21 @@
    "gaps": []
   },
   {
+   "url": "https://jobs.lever.co/tri/4cac9569-cc90-4dcd-96b8-d9777c35c943/apply",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Generalist Robot Learning",
+   "loc": "Los Altos, CA",
+   "age": 44,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "Python",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10491",
    "company": "Ralliant",
    "title": "Hardware Verification Engineer Co-op",
@@ -2656,18 +2651,6 @@
     "lab tools",
     "Git"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us",
-   "company": "Integration Innovation (i3)",
-   "title": "Embedded Systems Reverse Engineer Intern",
-   "loc": "Washington, DC",
-   "age": 46,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -2695,43 +2678,16 @@
    ]
   },
   {
-   "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true",
-   "company": "Reliable Robotics",
-   "title": "Hardware Test Engineer Intern",
-   "loc": "Mountain View, CA",
-   "age": 49,
+   "url": "https://i3-corps.jibeapply.com/jobs/5588?icims=1&lang=en-us",
+   "company": "Integration Innovation (i3)",
+   "title": "Embedded Systems Reverse Engineer Intern",
+   "loc": "Washington, DC",
+   "age": 47,
    "lane": "embedded",
-   "screen": "ok",
+   "screen": "unread",
    "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "KiCad/EDA"
-   ],
+   "fit": [],
    "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true",
-   "company": "Reliable Robotics",
-   "title": "FPGA Design Engineer Intern",
-   "loc": "Mountain View, CA",
-   "age": 49,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "firmware",
-    "lab tools",
-    "Verilog/FPGA",
-    "signals"
-   ],
-   "gaps": [
-    "SystemVerilog/UVM"
-   ]
   },
   {
    "url": "https://amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
@@ -2769,19 +2725,42 @@
    "gaps": []
   },
   {
-   "url": "https://www.amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
-   "company": "Amazon.com Services LLC",
-   "title": "2027 Applied Science Internship - Robotics - United States",
-   "loc": "North Reading, Massachusetts, USA",
-   "age": 49,
+   "url": "https://jobs.ashbyhq.com/reliable-robotics/0af72d5a-87b7-49a1-b49e-424d28758c9e/application?embed=true",
+   "company": "Reliable Robotics",
+   "title": "Hardware Test Engineer Intern",
+   "loc": "Mountain View, CA",
+   "age": 50,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
-    "C"
+    "C",
+    "C++",
+    "Python",
+    "KiCad/EDA"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.ashbyhq.com/reliable-robotics/131987a0-ede9-4291-9cd2-1aaadabd2a54/application?embed=true",
+   "company": "Reliable Robotics",
+   "title": "FPGA Design Engineer Intern",
+   "loc": "Mountain View, CA",
+   "age": 50,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "firmware",
+    "lab tools",
+    "Verilog/FPGA",
+    "signals"
    ],
    "gaps": [
-    "RF"
+    "SystemVerilog/UVM"
    ]
   },
   {
@@ -2801,11 +2780,27 @@
    "gaps": []
   },
   {
+   "url": "https://www.amazon.jobs/en/jobs/10604778/2027-applied-science-internship-robotics-united-states",
+   "company": "Amazon.com Services LLC",
+   "title": "2027 Applied Science Internship - Robotics - United States",
+   "loc": "North Reading, Massachusetts, USA",
+   "age": 50,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": [
+    "RF"
+   ]
+  },
+  {
    "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Power-Platform---Copilot-Studio-Intern---AI---Summer-Intern_REQ-15841",
    "company": "Entegris",
    "title": "Power Platform / Copilot Studio Intern – AI - Summer Intern",
    "loc": "Aurora, IL",
-   "age": 50,
+   "age": 51,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2817,7 +2812,7 @@
    "company": "Entegris",
    "title": "Embedded Software Engineering Intern",
    "loc": "Bloomington, MN",
-   "age": 50,
+   "age": 51,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2829,7 +2824,7 @@
    "company": "Astranis",
    "title": "Embedded Software Developer – Network/Payload Intern",
    "loc": "SF",
-   "age": 51,
+   "age": 52,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -2843,57 +2838,6 @@
    "gaps": [
     "RF"
    ]
-  },
-  {
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/XMLNAME-2027-Summer-Embedded-SW-Engineering-Intern_R67741-1",
-   "company": "Motorola",
-   "title": "2027 Summer Embedded SW Engineering Intern",
-   "loc": "Schaumburg, IL",
-   "age": 51,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-Processor-Hardware-Software-Integration-Engineer-Intern--Summer-2027-_JR-2604028",
-   "company": "GlobalFoundries",
-   "title": "AI Processor Hardware/Software Integration Engineer Intern (Summer 2027)",
-   "loc": "USA - Texas - Richardson",
-   "age": 51,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineering-Intern--Summer-2027-_JR-2604045",
-   "company": "GlobalFoundries",
-   "title": "Systems Engineer Intern",
-   "loc": "Richardson, TX",
-   "age": 52,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors",
-   "company": "Skyworks",
-   "title": "Product Test Engineer Intern",
-   "loc": "United States",
-   "age": 52,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "Python"
-   ],
-   "gaps": []
   },
   {
    "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
@@ -2920,6 +2864,30 @@
    ]
   },
   {
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/XMLNAME-2027-Summer-Embedded-SW-Engineering-Intern_R67741-1",
+   "company": "Motorola",
+   "title": "2027 Summer Embedded SW Engineering Intern",
+   "loc": "Schaumburg, IL",
+   "age": 52,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-Processor-Hardware-Software-Integration-Engineer-Intern--Summer-2027-_JR-2604028",
+   "company": "GlobalFoundries",
+   "title": "AI Processor Hardware/Software Integration Engineer Intern (Summer 2027)",
+   "loc": "USA - Texas - Richardson",
+   "age": 52,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://jobs.lever.co/pivotal/442a0450-f911-4ac1-a112-03374217f7fb/apply",
    "company": "Pivotal Aero",
    "title": "Electrical Engineering Intern",
@@ -2936,11 +2904,50 @@
    "gaps": []
   },
   {
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Systems-Engineering-Intern--Summer-2027-_JR-2604045",
+   "company": "GlobalFoundries",
+   "title": "Systems Engineer Intern",
+   "loc": "Richardson, TX",
+   "age": 53,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://careers.skyworksinc.com/job/Austin-Intern-TX-78702/1449344500/?ats=successfactors",
+   "company": "Skyworks",
+   "title": "Product Test Engineer Intern",
+   "loc": "United States",
+   "age": 53,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "Python"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257",
+   "company": "Enovation Controls",
+   "title": "Embedded Machine Learning Engineer Intern",
+   "loc": "Tulsa, OK",
+   "age": 56,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b/apply",
    "company": "Zoox",
    "title": "Hardware Engineer Intern - Vehicle Systems",
    "loc": "Foster City, CA",
-   "age": 56,
+   "age": 57,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -2961,23 +2968,11 @@
    "gaps": []
   },
   {
-   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4646257",
-   "company": "Enovation Controls",
-   "title": "Embedded Machine Learning Engineer Intern",
-   "loc": "Tulsa, OK",
-   "age": 56,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
    "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824",
    "company": "Moog",
    "title": "Electrical Engineering Intern",
    "loc": "Torrance, CA",
-   "age": 56,
+   "age": 57,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -2989,7 +2984,7 @@
    "company": "Trinzic",
    "title": "Defense & Intel Electrical Engineer Intern - Defense & Intel",
    "loc": "Orlando, FL; King of Prussia, PA; Colorado Springs, CO; Lexi",
-   "age": 57,
+   "age": 58,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3005,7 +3000,7 @@
    "company": "Great American Insurance Company",
    "title": "Business Intelligence Intern - Power BI",
    "loc": "Cincinnati, OH",
-   "age": 58,
+   "age": 59,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3019,7 +3014,7 @@
    "company": "Bose",
    "title": "DSP/ML Research Engineer Intern",
    "loc": "Framingham, MA",
-   "age": 58,
+   "age": 59,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3034,11 +3029,29 @@
    "gaps": []
   },
   {
+   "url": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors",
+   "company": "Skyworks",
+   "title": "Timing Analog Mixed Signal Design Intern",
+   "loc": "United States",
+   "age": 59,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "Python",
+    "KiCad/EDA"
+   ],
+   "gaps": [
+    "analog IC"
+   ]
+  },
+  {
    "url": "https://careers.skyworksinc.com/job/Andover-RF-Design-Automation-&-Validation-SummerFall-Co-Op-(June-Dec-'27)-MA-01810/1447657600/?ats=successfactors",
    "company": "Skyworks",
    "title": "RF Design Automation & Validation Co-op",
    "loc": "Andover, MA",
-   "age": 58,
+   "age": 59,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -3064,7 +3077,7 @@
    "company": "Bose",
    "title": "DSP/ML Research Engineer Intern | Summer 2027",
    "loc": "US, MA - Framingham",
-   "age": 58,
+   "age": 59,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3077,63 +3090,6 @@
     "signals"
    ],
    "gaps": []
-  },
-  {
-   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506292",
-   "company": "onsemi",
-   "title": "Device Characterization Intern",
-   "loc": "San Jose, CA",
-   "age": 59,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "Python",
-    "lab tools",
-    "ML/PyTorch"
-   ],
-   "gaps": [
-    "LabVIEW"
-   ]
-  },
-  {
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877",
-   "company": "Marvell",
-   "title": "Hardware Signal Integrity Intern",
-   "loc": "Santa Clara, CA",
-   "age": 59,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "embedded",
-    "firmware",
-    "PCB",
-    "KiCad/EDA",
-    "lab tools",
-    "signals"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000/?ats=successfactors",
-   "company": "Skyworks",
-   "title": "Timing Analog Mixed Signal Design Intern",
-   "loc": "United States",
-   "age": 59,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "Python",
-    "KiCad/EDA"
-   ],
-   "gaps": [
-    "analog IC"
-   ]
   },
   {
    "url": "https://lamresearch.eightfold.ai/careers/job/1099556276556",
@@ -3154,11 +3110,50 @@
    ]
   },
   {
+   "url": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506292",
+   "company": "onsemi",
+   "title": "Device Characterization Intern",
+   "loc": "San Jose, CA",
+   "age": 60,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "Python",
+    "lab tools",
+    "ML/PyTorch"
+   ],
+   "gaps": [
+    "LabVIEW"
+   ]
+  },
+  {
+   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877",
+   "company": "Marvell",
+   "title": "Hardware Signal Integrity Intern",
+   "loc": "Santa Clara, CA",
+   "age": 60,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "embedded",
+    "firmware",
+    "PCB",
+    "KiCad/EDA",
+    "lab tools",
+    "signals"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/Design-Verification-Engineer-Intern--Summer-2027-_JR-2604024",
    "company": "GlobalFoundries",
    "title": "Design Verification Engineer Intern",
    "loc": "Richardson, TX",
-   "age": 60,
+   "age": 61,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -3170,38 +3165,11 @@
    "company": "Tevora",
    "title": "Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC)",
    "loc": "Irvine, CA",
-   "age": 62,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263",
-   "company": "GlobalFoundries",
-   "title": "Device Engineering Intern - Silicon Photonics",
-   "loc": "Malta, NY",
-   "age": 63,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
-   "company": "NVIDIA",
-   "title": "Compiler Software Engineering Intern - Summer 2027",
-   "loc": "US, WA, Redmond",
    "age": 63,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
-   "fit": [
-    "C++",
-    "ML/PyTorch"
-   ],
+   "fit": [],
    "gaps": []
   },
   {
@@ -3221,11 +3189,38 @@
    "gaps": []
   },
   {
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Device-Engineering-Intern--Silicon-Photonics--Summer-2027-_JR-2604263",
+   "company": "GlobalFoundries",
+   "title": "Device Engineering Intern - Silicon Photonics",
+   "loc": "Malta, NY",
+   "age": 64,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
+   "company": "NVIDIA",
+   "title": "Compiler Software Engineering Intern - Summer 2027",
+   "loc": "US, WA, Redmond",
+   "age": 64,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
    "company": "NVIDIA",
    "title": "Compiler Software Engineer Intern",
    "loc": "Redmond, WA",
-   "age": 64,
+   "age": 65,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3240,48 +3235,13 @@
    "company": "NVIDIA",
    "title": "VLSI CAD Timing Intern - Applied AI",
    "loc": "Santa Clara, CA; United States",
-   "age": 64,
+   "age": 65,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
     "Python",
     "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply",
-   "company": "Toyota Research Institute",
-   "title": "Robotics Intern - Trustworthy Learning under Uncertainty",
-   "loc": "Los Altos, CA",
-   "age": 66,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "Python",
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
-   "company": "Waymo",
-   "title": "Sensor Performance Engineer Intern",
-   "loc": "Mountain View, CA",
-   "age": 66,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "Currently enrolled in an MS or PhD program in Electrical Engineering, Physics, Computer Science, or a related field."
-    }
-   ],
-   "fit": [
-    "Python",
-    "signals"
    ],
    "gaps": []
   },
@@ -3301,31 +3261,37 @@
    "gaps": []
   },
   {
-   "url": "https://amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
-   "company": "Amazon",
-   "title": "Cloud Hardware Development Engineer Intern",
-   "loc": "Austin, TX; Cupertino, CA",
-   "age": 70,
+   "url": "https://jobs.lever.co/tri/6f60ff79-c902-466a-912c-7ab849ce6424/apply",
+   "company": "Toyota Research Institute",
+   "title": "Robotics Intern - Trustworthy Learning under Uncertainty",
+   "loc": "Los Altos, CA",
+   "age": 67,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
-    "C",
-    "MCU"
+    "Python",
+    "ML/PyTorch"
    ],
    "gaps": []
   },
   {
-   "url": "https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
-   "company": "Amazon",
-   "title": "ASIC Engineer Intern",
-   "loc": "Sunnyvale, CA",
-   "age": 70,
+   "url": "https://careers.withwaymo.com/jobs?gh_jid=8319171",
+   "company": "Waymo",
+   "title": "Sensor Performance Engineer Intern",
+   "loc": "Mountain View, CA",
+   "age": 67,
    "lane": "embedded",
-   "screen": "ok",
-   "why": [],
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限碩士/博士",
+     "quote": "Currently enrolled in an MS or PhD program in Electrical Engineering, Physics, Computer Science, or a related field."
+    }
+   ],
    "fit": [
-    "C"
+    "Python",
+    "signals"
    ],
    "gaps": []
   },
@@ -3364,11 +3330,52 @@
    "gaps": []
   },
   {
+   "url": "https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007",
+   "company": "Peak Energy",
+   "title": "Systems Integration and Test Engineer Intern",
+   "loc": "Burlingame, CA",
+   "age": 71,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
+   "company": "Amazon",
+   "title": "Cloud Hardware Development Engineer Intern",
+   "loc": "Austin, TX; Cupertino, CA",
+   "age": 71,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "MCU"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
+   "company": "Amazon",
+   "title": "ASIC Engineer Intern",
+   "loc": "Sunnyvale, CA",
+   "age": 71,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048/application?embed=true",
    "company": "Rivian and Volkswagen Group Technologies",
    "title": "Software Engineer Intern - Embedded Platforms",
    "loc": "Palo Alto, CA; Champaign, IL; Irvine, CA",
-   "age": 70,
+   "age": 71,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3390,7 +3397,7 @@
    "company": "Rivian and Volkswagen Group Technologies",
    "title": "Software Engineer Intern - Vehicle Controls",
    "loc": "Palo Alto, CA; Irvine, CA",
-   "age": 70,
+   "age": 71,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3406,57 +3413,17 @@
    ]
   },
   {
-   "url": "https://peakenergy.com/get-in-touch/careers/jobs?job_id=5272567007&gh_jid=5272567007",
-   "company": "Peak Energy",
-   "title": "Systems Integration and Test Engineer Intern",
-   "loc": "Burlingame, CA",
-   "age": 71,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
    "url": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
    "company": "Amazon.com Services LLC",
    "title": "System Development Engineer Intern/Co-op, ROBOTICS -  2027",
    "loc": "North Reading, Massachusetts, USA",
-   "age": 71,
+   "age": 72,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
     "C"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089",
-   "company": "NVIDIA",
-   "title": "Research Intern - Robotic Perception and Learning",
-   "loc": "Seattle, WA; Redmond, WA; Santa Clara, CA",
-   "age": 72,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Embedded-Software-Engineering_R92952",
-   "company": "Smith+Nephew",
-   "title": "Co-Op Embedded Software Engineering",
-   "loc": "Andover, MA",
-   "age": 72,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -3476,11 +3443,53 @@
    ]
   },
   {
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Redmond/PhD-Research-Intern--Robotic-Perception-and-Learning---2027_JR2027089",
+   "company": "NVIDIA",
+   "title": "Research Intern - Robotic Perception and Learning",
+   "loc": "Seattle, WA; Redmond, WA; Santa Clara, CA",
+   "age": 73,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "Python",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Embedded-Software-Engineering_R92952",
+   "company": "Smith+Nephew",
+   "title": "Co-Op Embedded Software Engineering",
+   "loc": "Andover, MA",
+   "age": 73,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641",
+   "company": "The Allen Institute for AI",
+   "title": "Research Intern - Robotics",
+   "loc": "Seattle, WA",
+   "age": 74,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Mayfield-Heights-Ohio-United-States/Intern--Hardware-Development-Engineer--May---Aug-2027-_R26-6892-2",
    "company": "Rockwell Automation",
    "title": "Hardware Development Engineer Intern",
    "loc": "Mayfield Heights, OH",
-   "age": 73,
+   "age": 74,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -3492,7 +3501,7 @@
    "company": "Skydio",
    "title": "Electrical Engineer Intern",
    "loc": "San Mateo, CA",
-   "age": 73,
+   "age": 74,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3510,25 +3519,11 @@
    ]
   },
   {
-   "url": "https://job-boards.greenhouse.io/thealleninstitute/jobs/8293641",
-   "company": "The Allen Institute for AI",
-   "title": "Research Intern - Robotics",
-   "loc": "Seattle, WA",
-   "age": 74,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
    "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Autonomous-Driving-Verification---Validation-Intern---Summer-2027---Santa-Clara--CA_R00214263",
    "company": "Nissan",
    "title": "AI Autonomous Driving Verification & Validation Intern - Summer 2027 - Santa Clara, CA",
    "loc": "Santa Clara, California - United States of America",
-   "age": 74,
+   "age": 75,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -3540,7 +3535,7 @@
    "company": "GlobalFoundries",
    "title": "AI/ML Systems Engineering Intern (Summer 2027)",
    "loc": "USA - Texas - Richardson",
-   "age": 74,
+   "age": 75,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -3581,87 +3576,6 @@
    "gaps": []
   },
   {
-   "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
-   "company": "Amazon",
-   "title": "Hardware Development Engineer Intern",
-   "loc": "North Reading, MA; Hawthorne, CA; Sunnyvale, CA",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
-  {
-   "url": "https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704/apply",
-   "company": "Field AI",
-   "title": "Robotics Research Intern - Embodied AI",
-   "loc": "Irvine, CA",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply",
-   "company": "Field AI",
-   "title": "Research Scientist Intern - Robot Learning & Manipulation",
-   "loc": "Irvine, CA",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C++",
-    "Python",
-    "MCU",
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-2",
-   "company": "GE Vernova",
-   "title": "Power System Intern",
-   "loc": "Bellevue, WA",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "不提供簽證擔保",
-     "quote": "Must have the ability to work in the US for an unlimited amount of time without sponsorship"
-    }
-   ],
-   "fit": [
-    "Python",
-    "ML/PyTorch"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891-1",
-   "company": "Rockwell Automation",
-   "title": "Hardware Development Engineer Co-op",
-   "loc": "Mayfield Heights, OH",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
    "url": "https://careers.formlabs.com/job/8212683/apply/?gh_jid=8212683",
    "company": "Formlabs",
    "title": "Hardware Systems Integration Intern",
@@ -3675,42 +3589,6 @@
     "embedded",
     "firmware"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
-   "company": "Nissan Global",
-   "title": "AI Robotics Research Intern",
-   "loc": "Santa Clara, CA",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Chelmsford-Massachusetts-United-States/Co-op--Electrical-Engineer--June---Dec-2027-_R26-7706-1",
-   "company": "Rockwell Automation",
-   "title": "Electrical Engineer Co-op",
-   "loc": "Chelmsford, MA",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
-   "company": "Nissan",
-   "title": "AI Robotics Research Intern - Summer 2027 - Santa Clara, CA",
-   "loc": "Santa Clara, California - United States of America",
-   "age": 79,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -3753,11 +3631,128 @@
    ]
   },
   {
+   "url": "https://amazon.jobs/en/jobs/10578090/hardware-development-engineer-intern-summer-2027",
+   "company": "Amazon",
+   "title": "Hardware Development Engineer Intern",
+   "loc": "North Reading, MA; Hawthorne, CA; Sunnyvale, CA",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": [
+    "RF"
+   ]
+  },
+  {
+   "url": "https://jobs.lever.co/field-ai/ef35c537-b864-479f-9dbe-b30429ac7704/apply",
+   "company": "Field AI",
+   "title": "Robotics Research Intern - Embodied AI",
+   "loc": "Irvine, CA",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "Python",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.lever.co/field-ai/b37569c3-d07f-4968-82dc-44020f34e54e/apply",
+   "company": "Field AI",
+   "title": "Research Scientist Intern - Robot Learning & Manipulation",
+   "loc": "Irvine, CA",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C++",
+    "Python",
+    "MCU",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Bellevue/GE-Vernova---AGI---Grid-Foundational-Models-Intern---Summer-2027_R5054820-2",
+   "company": "GE Vernova",
+   "title": "Power System Intern",
+   "loc": "Bellevue, WA",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "不提供簽證擔保",
+     "quote": "Must have the ability to work in the US for an unlimited amount of time without sponsorship"
+    }
+   ],
+   "fit": [
+    "Python",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Co-op--Hardware-Development-Engineer--June---Dec-2027-_R26-6891-1",
+   "company": "Rockwell Automation",
+   "title": "Hardware Development Engineer Co-op",
+   "loc": "Mayfield Heights, OH",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
+   "company": "Nissan Global",
+   "title": "AI Robotics Research Intern",
+   "loc": "Santa Clara, CA",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Chelmsford-Massachusetts-United-States/Co-op--Electrical-Engineer--June---Dec-2027-_R26-7706-1",
+   "company": "Rockwell Automation",
+   "title": "Electrical Engineer Co-op",
+   "loc": "Chelmsford, MA",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://alliance.wd3.myworkdayjobs.com/nissanjobs/job/Santa-Clara-California---United-States-of-America/AI-Robotics-Research-Intern---Summer-2027---Santa-Clara--CA_R00214267",
+   "company": "Nissan",
+   "title": "AI Robotics Research Intern - Summer 2027 - Santa Clara, CA",
+   "loc": "Santa Clara, California - United States of America",
+   "age": 80,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://www.amazon.jobs/en/jobs/10576619/asic-engineer-intern-summer-2027",
    "company": "Amazon.com Services LLC",
    "title": "ASIC Engineer Intern, Summer 2027",
    "loc": "Sunnyvale, California, USA",
-   "age": 80,
+   "age": 81,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3771,7 +3766,7 @@
    "company": "Amazon.com Services LLC",
    "title": "Hardware Development Engineer Intern,  Summer 2027",
    "loc": "Sunnyvale, California, USA",
-   "age": 80,
+   "age": 81,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3787,18 +3782,6 @@
    "company": "Zipline",
    "title": "Firmware Engineer Intern",
    "loc": "South SF",
-   "age": 83,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658",
-   "company": "Applied Materials",
-   "title": "Electrical Engineer Intern - Controls/PCB",
-   "loc": "Gloucester, MA",
    "age": 84,
    "lane": "embedded",
    "screen": "unread",
@@ -3819,11 +3802,23 @@
    "gaps": []
   },
   {
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Summer-Electrical-Engineer--Intern--Controls-PCB----BS-or-MS--Gloucester--MA-_R2630658",
+   "company": "Applied Materials",
+   "title": "Electrical Engineer Intern - Controls/PCB",
+   "loc": "Gloucester, MA",
+   "age": 85,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://job-boards.greenhouse.io/ruggedrobotics/jobs/4724214005",
    "company": "Rugged Robotics",
    "title": "Electrical Engineer Intern Co-op",
    "loc": "Houston, TX",
-   "age": 85,
+   "age": 86,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3839,7 +3834,7 @@
    "company": "Rugged Robotics",
    "title": "Robotics Software Intern Co-op",
    "loc": "Houston, TX",
-   "age": 85,
+   "age": 86,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3851,11 +3846,23 @@
    "gaps": []
   },
   {
+   "url": "https://uscareeropenings-alliancelaundry.icims.com/jobs/13348/job?mobile=true&needsRedirect=false",
+   "company": "Alliance Laundry Systems",
+   "title": "Embedded Firmware Co-op",
+   "loc": "Ripon, WI",
+   "age": 87,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://amazon.jobs/en/jobs/10571374/software-development-engineer-embedded-systems-intern-amazon-leo-summer-2027-usa",
    "company": "Amazon",
    "title": "Software Engineer Intern - Embedded Systems",
    "loc": "Redmond, WA; Northridge, LA",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3871,7 +3878,7 @@
    "company": "Waymo",
    "title": "Research Intern - Perception Foundation Models",
    "loc": "Mountain View, CA",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3886,7 +3893,7 @@
    "company": "Nissan Global",
    "title": "Systems Engineer Intern - Summer 2027",
    "loc": "Canton, MS",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3900,7 +3907,7 @@
    "company": "Skyband Systems",
    "title": "Avionics Hardware & Test Engineer Intern",
    "loc": "Kirkland, WA",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3921,7 +3928,7 @@
    "company": "Schneider Electric",
    "title": "Electronics Hardware Engineer Co-op",
    "loc": "Raleigh, NC; Cedar Rapids, IA",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -3933,7 +3940,7 @@
    "company": "Amazon",
    "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
    "loc": "Redmond, Washington, USA",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -3947,37 +3954,13 @@
    "company": "Amazon.com Services LLC",
    "title": "Software Development Engineer (Embedded Systems) Intern, Amazon Leo - Summer 2027 (USA)",
    "loc": "Redmond, Washington, USA",
-   "age": 86,
+   "age": 87,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
    "fit": [
     "C"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708",
-   "company": "NVIDIA",
-   "title": "PCIe Design Verification Intern",
-   "loc": "Austin, TX",
-   "age": 87,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://uscareeropenings-alliancelaundry.icims.com/jobs/13348/job?mobile=true&needsRedirect=false",
-   "company": "Alliance Laundry Systems",
-   "title": "Embedded Firmware Co-op",
-   "loc": "Ripon, WI",
-   "age": 87,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -3995,23 +3978,6 @@
    "gaps": [
     "Rust"
    ]
-  },
-  {
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
-   "company": "General Motors",
-   "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
-   "loc": "Sunnyvale, CA",
-   "age": 88,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "ML/PyTorch"
-   ],
-   "gaps": []
   },
   {
    "url": "https://jobs.eu.lever.co/cirrus/2ca7b254-5c91-4a4e-9ba8-d05c8604eca2/apply",
@@ -4094,11 +4060,40 @@
    ]
   },
   {
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/PCIe-Design-Verification-Intern---Summer-2027_JR2026708",
+   "company": "NVIDIA",
+   "title": "PCIe Design Verification Intern",
+   "loc": "Austin, TX",
+   "age": 88,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Intern--Autonomous-Vehicles--Software-Validation--PhD-_JR-202621649",
+   "company": "General Motors",
+   "title": "Machine Learning Intern - Autonomous Vehicles - Software Validation",
+   "loc": "Sunnyvale, CA",
+   "age": 89,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "ML/PyTorch"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Software-Verification-Engineer--AV-AI-Platform_JR-202621697",
    "company": "General Motors",
    "title": "2027 Summer Intern – Software Verification Engineer, AV/AI Platform",
    "loc": "Warren, Michigan, United States of America",
-   "age": 91,
+   "age": 92,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -4110,7 +4105,7 @@
    "company": "Amazon",
    "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
    "loc": "Seattle, Washington, USA",
-   "age": 91,
+   "age": 92,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4126,7 +4121,7 @@
    "company": "Amazon.com Services LLC",
    "title": "Software Development Engineer Intern (Embedded Systems) - Summer 2027 (USA)",
    "loc": "Seattle, Washington, USA",
-   "age": 91,
+   "age": 92,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4142,7 +4137,7 @@
    "company": "Marvell",
    "title": "Firmware Engineer Intern - MS - Summer 2027",
    "loc": "Santa Clara, CA",
-   "age": 92,
+   "age": 93,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -4177,7 +4172,7 @@
    "company": "Amazon",
    "title": "2027 Frontier AI & Robotics Internship (Undergraduate) - United States, Frontier AI & Robotics, Frontier AI & Robotics",
    "loc": "San Francisco, California, USA",
-   "age": 93,
+   "age": 94,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4215,19 +4210,7 @@
    "company": "Philips",
    "title": "Intern – Embedded Systems Test Automation Engineer – Bothell, WA – Summer 2027",
    "loc": "Bothell, Washington, United States",
-   "age": 95,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false",
-   "company": "Barrios",
-   "title": "Data and Computer Engineering/Computer Science Intern",
-   "loc": "Houston, TX",
-   "age": 98,
+   "age": 96,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -4279,11 +4262,23 @@
    "gaps": []
   },
   {
+   "url": "https://careers-barrios.icims.com/jobs/2897/job?mobile=true&needsRedirect=false",
+   "company": "Barrios",
+   "title": "Data and Computer Engineering/Computer Science Intern",
+   "loc": "Houston, TX",
+   "age": 99,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://elkay.wd1.myworkdayjobs.com/Elkay_External/job/Milwaukee-WI/Embedded-Hardware-Intern--Summer-2027-_REQ-020151",
    "company": "Zurn Elkay Water Solutions",
    "title": "Embedded Hardware Intern",
    "loc": "Milwaukee, WI",
-   "age": 98,
+   "age": 99,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -4295,7 +4290,7 @@
    "company": "Veranex",
    "title": "Electrical Engineer Intern",
    "loc": "Providence, RI",
-   "age": 98,
+   "age": 99,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -4307,7 +4302,7 @@
    "company": "Zurn Elkay Water Solutions",
    "title": "Embedded Hardware Intern (Summer 2027)",
    "loc": "Milwaukee, WI",
-   "age": 98,
+   "age": 99,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -4319,7 +4314,7 @@
    "company": "Astranis",
    "title": "FPGA Intern - Summer 2027",
    "loc": "SF",
-   "age": 99,
+   "age": 100,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -4337,27 +4332,6 @@
     "SystemVerilog/UVM",
     "RF"
    ]
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704784006",
-   "company": "Astranis",
-   "title": "Electrical Engineer Intern",
-   "loc": "SF",
-   "age": 100,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限美國公民/綠卡/US person",
-     "quote": "US Citizenship or Green Card"
-    }
-   ],
-   "fit": [
-    "C",
-    "Python",
-    "lab tools"
-   ],
-   "gaps": []
   },
   {
    "url": "https://twosigma.avature.net/careers/JobDetail/14289",
@@ -4382,11 +4356,32 @@
    ]
   },
   {
+   "url": "https://job-boards.greenhouse.io/astranis/jobs/4704784006",
+   "company": "Astranis",
+   "title": "Electrical Engineer Intern",
+   "loc": "SF",
+   "age": 101,
+   "lane": "embedded",
+   "screen": "no",
+   "why": [
+    {
+     "rule": "限美國公民/綠卡/US person",
+     "quote": "US Citizenship or Green Card"
+    }
+   ],
+   "fit": [
+    "C",
+    "Python",
+    "lab tools"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Summer-2027-Autonomy---Robotics-Engineering-Intern_8551",
    "company": "AeroVironment",
    "title": "Autonomy & Robotics Engineer Intern",
    "loc": "Moorpark, CA",
-   "age": 102,
+   "age": 103,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -4408,7 +4403,7 @@
    "company": "NVIDIA",
    "title": "Research Intern - Robotics",
    "loc": "Seattle, WA; Santa Clara, CA",
-   "age": 102,
+   "age": 103,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -4429,7 +4424,7 @@
    "company": "Skyworks",
    "title": "Timing IC-Validation Intern",
    "loc": "Austin, TX",
-   "age": 102,
+   "age": 103,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4440,18 +4435,6 @@
     "KiCad/EDA",
     "lab tools"
    ],
-   "gaps": []
-  },
-  {
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720737089",
-   "company": "Qualcomm",
-   "title": "Embedded Engineering Internship - Summer 2027",
-   "loc": "San Diego, California, United States of America; Boxborough,",
-   "age": 102,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
    "gaps": []
   },
   {
@@ -4467,123 +4450,10 @@
    "gaps": []
   },
   {
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720740637",
-   "company": "Qualcomm",
-   "title": "Wireless Systems Engineering Internship - Summer 2027",
-   "loc": "San Diego, California, United States of America; Boxborough,",
-   "age": 105,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "Currently enrolled in a Master’s or PhD degree program in computer engineering, electrical engineering, or a related field"
-    }
-   ],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded",
-    "ML/PyTorch",
-    "signals"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
-  {
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720740649",
-   "company": "Qualcomm",
-   "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027",
-   "loc": "San Diego, California, United States of America; Austin, Tex",
-   "age": 105,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "Currently enrolled in a Master’s or PhD degree program in computer engineering, electrical engineering, or a related field"
-    }
-   ],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded",
-    "Verilog/FPGA",
-    "ML/PyTorch",
-    "signals"
-   ],
-   "gaps": [
-    "SystemVerilog/UVM"
-   ]
-  },
-  {
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720740912",
-   "company": "Qualcomm",
-   "title": "RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027",
-   "loc": "San Diego, California, United States of America; Tempe, Ariz",
-   "age": 105,
-   "lane": "embedded",
-   "screen": "no",
-   "why": [
-    {
-     "rule": "限碩士/博士",
-     "quote": "Currently enrolled in a Master’s or PhD degree program in computer engineering, computer science, electrical engineering, or a related field"
-    }
-   ],
-   "fit": [
-    "Python",
-    "PCB",
-    "Verilog/FPGA",
-    "signals"
-   ],
-   "gaps": [
-    "SystemVerilog/UVM",
-    "Cadence/Synopsys",
-    "RF",
-    "analog IC"
-   ]
-  },
-  {
    "url": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482",
    "company": "Smith+Nephew",
    "title": "Intern Robotics Software Engineering",
    "loc": "US - Pittsburgh, PA",
-   "age": 106,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c/apply",
-   "company": "CesiumAstro",
-   "title": "Electrical Engineer Intern - Hardware",
-   "loc": "Westminster, CO",
-   "age": 107,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "PCB",
-    "KiCad/EDA",
-    "lab tools"
-   ],
-   "gaps": [
-    "RF"
-   ]
-  },
-  {
-   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1",
-   "company": "Teledyne",
-   "title": "Systems Engineering Intern - Summer 2027",
-   "loc": "Huntsville, AL",
    "age": 107,
    "lane": "embedded",
    "screen": "unread",
@@ -4637,34 +4507,31 @@
    "gaps": []
   },
   {
-   "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Firmware-Engineering-Co-op_JR100324",
-   "company": "Bracco",
-   "title": "Firmware Engineer Co-op",
-   "loc": "Eden Prairie, MN",
+   "url": "https://jobs.lever.co/CesiumAstro/ccb0f99f-0cc7-4517-8d1c-faeca53b5e5c/apply",
+   "company": "CesiumAstro",
+   "title": "Electrical Engineer Intern - Hardware",
+   "loc": "Westminster, CO",
    "age": 108,
    "lane": "embedded",
-   "screen": "unread",
+   "screen": "ok",
    "why": [],
-   "fit": [],
-   "gaps": []
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "PCB",
+    "KiCad/EDA",
+    "lab tools"
+   ],
+   "gaps": [
+    "RF"
+   ]
   },
   {
-   "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/8496",
-   "company": "HiArc",
-   "title": "Electrical Engineer Intern",
-   "loc": "Merrimack, NH",
-   "age": 108,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Software-Engineering-Intern---Robotics-R-D_R-099919",
-   "company": "Johnson & Johnson",
-   "title": "Software Engineering Intern - Robotics R&D",
-   "loc": "Santa Clara, California, United States of America",
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/EADSIM-MBSE-Intern--Summer-2027-_REQ36670-1",
+   "company": "Teledyne",
+   "title": "Systems Engineering Intern - Summer 2027",
+   "loc": "Huntsville, AL",
    "age": 108,
    "lane": "embedded",
    "screen": "unread",
@@ -4723,11 +4590,47 @@
    "gaps": []
   },
   {
+   "url": "https://bracco.wd103.myworkdayjobs.com/braccocareers/job/USA-Eden-Prairie-Minnesota-55344/Firmware-Engineering-Co-op_JR100324",
+   "company": "Bracco",
+   "title": "Firmware Engineer Co-op",
+   "loc": "Eden Prairie, MN",
+   "age": 109,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://jobs.dayforcehcm.com/en-US/twentysixd/KMCAREERSITE/jobs/8496",
+   "company": "HiArc",
+   "title": "Electrical Engineer Intern",
+   "loc": "Merrimack, NH",
+   "age": 109,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Software-Engineering-Intern---Robotics-R-D_R-099919",
+   "company": "Johnson & Johnson",
+   "title": "Software Engineering Intern - Robotics R&D",
+   "loc": "Santa Clara, California, United States of America",
+   "age": 109,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
    "url": "https://careers.formlabs.com/job/8172394/apply/?gh_jid=8172394",
    "company": "Formlabs",
    "title": "Hardware R&D Engineering Intern",
    "loc": "Somerville, MA",
-   "age": 109,
+   "age": 110,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4741,7 +4644,7 @@
    "company": "Formlabs",
    "title": "Electrical Engineer Intern",
    "loc": "Somerville, MA",
-   "age": 109,
+   "age": 110,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4753,32 +4656,6 @@
     "lab tools"
    ],
    "gaps": []
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a/application?embed=true",
-   "company": "Bedrock Robotics",
-   "title": "Hardware Engineer Intern",
-   "loc": "SF",
-   "age": 112,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C",
-    "C++",
-    "Python",
-    "embedded",
-    "CAN",
-    "UART/I2C/SPI",
-    "PCB",
-    "KiCad/EDA",
-    "lab tools",
-    "Git"
-   ],
-   "gaps": [
-    "Rust",
-    "Cadence/Synopsys"
-   ]
   },
   {
    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010801",
@@ -4804,16 +4681,30 @@
    ]
   },
   {
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/DSP--Digital-Signal-Processing--Software-Engineering-Intern---Summer-2027_R68734",
-   "company": "Motorola",
-   "title": "DSP (Digital Signal Processing) Software Engineering Intern - Summer 2027",
-   "loc": "Plantation, FL",
-   "age": 112,
+   "url": "https://jobs.ashbyhq.com/bedrock-robotics/949feb1b-c60f-43c5-94de-7dd9cd70ba4a/application?embed=true",
+   "company": "Bedrock Robotics",
+   "title": "Hardware Engineer Intern",
+   "loc": "SF",
+   "age": 113,
    "lane": "embedded",
-   "screen": "unread",
+   "screen": "ok",
    "why": [],
-   "fit": [],
-   "gaps": []
+   "fit": [
+    "C",
+    "C++",
+    "Python",
+    "embedded",
+    "CAN",
+    "UART/I2C/SPI",
+    "PCB",
+    "KiCad/EDA",
+    "lab tools",
+    "Git"
+   ],
+   "gaps": [
+    "Rust",
+    "Cadence/Synopsys"
+   ]
   },
   {
    "url": "https://jobs.ashbyhq.com/bedrock-robotics/d7da851b-55c2-45d4-bf8b-aa879282f25c/application?embed=true",
@@ -4831,44 +4722,16 @@
    "gaps": []
   },
   {
-   "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8549",
-   "company": "Avav",
-   "title": "Summer 2027 Embedded Software Engineering Intern",
-   "loc": "Simi Valley, CA",
+   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/DSP--Digital-Signal-Processing--Software-Engineering-Intern---Summer-2027_R68734",
+   "company": "Motorola",
+   "title": "DSP (Digital Signal Processing) Software Engineering Intern - Summer 2027",
+   "loc": "Plantation, FL",
    "age": 113,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
    "fit": [],
    "gaps": []
-  },
-  {
-   "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Hardware-and-Software-Engineering-Intern---Ditch-Witch_JR17183",
-   "company": "The Toro Company",
-   "title": "Hardware and Software Engineering Intern - Ditch Witch",
-   "loc": "Perry, OK",
-   "age": 113,
-   "lane": "embedded",
-   "screen": "unread",
-   "why": [],
-   "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
-   "company": "Amazon.com Services LLC",
-   "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
-   "loc": "North Reading, Massachusetts, USA",
-   "age": 113,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C"
-   ],
-   "gaps": [
-    "RF"
-   ]
   },
   {
    "url": "https://careers.jhuapl.edu/jobs/59993?icims=1",
@@ -4883,10 +4746,10 @@
    "gaps": []
   },
   {
-   "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineering-Intern_R17947",
-   "company": "TTM Technologies",
-   "title": "Electrical Engineering Intern",
-   "loc": "Syracuse, NY",
+   "url": "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Summer-2027-Embedded-Software-Engineering-Intern_8549",
+   "company": "Avav",
+   "title": "Summer 2027 Embedded Software Engineering Intern",
+   "loc": "Simi Valley, CA",
    "age": 114,
    "lane": "embedded",
    "screen": "unread",
@@ -4895,9 +4758,21 @@
    "gaps": []
   },
   {
-   "url": "https://www.amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
+   "url": "https://ttc.wd1.myworkdayjobs.com/Toro_External_Careers/job/Perry-OK/Hardware-and-Software-Engineering-Intern---Ditch-Witch_JR17183",
+   "company": "The Toro Company",
+   "title": "Hardware and Software Engineering Intern - Ditch Witch",
+   "loc": "Perry, OK",
+   "age": 114,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10536817/industrial-development-engineer-intern-co-op-robotics-2027",
    "company": "Amazon.com Services LLC",
-   "title": "Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
+   "title": "Industrial Development Engineer Intern/Co-op, ROBOTICS - 2027",
    "loc": "North Reading, Massachusetts, USA",
    "age": 114,
    "lane": "embedded",
@@ -4906,7 +4781,9 @@
    "fit": [
     "C"
    ],
-   "gaps": []
+   "gaps": [
+    "RF"
+   ]
   },
   {
    "url": "https://jobs.ashbyhq.com/bedrock-robotics/1f413f83-b897-4938-a19e-ab91bd326c51/application?embed=true",
@@ -4940,11 +4817,37 @@
    "gaps": []
   },
   {
+   "url": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Electrical-Engineering-Intern_R17947",
+   "company": "TTM Technologies",
+   "title": "Electrical Engineering Intern",
+   "loc": "Syracuse, NY",
+   "age": 115,
+   "lane": "embedded",
+   "screen": "unread",
+   "why": [],
+   "fit": [],
+   "gaps": []
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10535282/hardware-development-engineer-intern-co-op-robotics-2027",
+   "company": "Amazon.com Services LLC",
+   "title": "Hardware Development Engineer Intern/Co-Op, ROBOTICS - 2027",
+   "loc": "North Reading, Massachusetts, USA",
+   "age": 115,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": []
+  },
+  {
    "url": "https://jobs.smartrecruiters.com/Solidigm/744000147613769",
    "company": "Solidigm",
    "title": "Software Engineering Intern - Firmware & AI Engineering",
    "loc": "Rancho Cordova, CA",
-   "age": 118,
+   "age": 119,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4964,7 +4867,7 @@
    "company": "Solidigm",
    "title": "Hardware & Product Development Engineering Intern",
    "loc": "Rancho Cordova, CA",
-   "age": 118,
+   "age": 119,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4980,7 +4883,7 @@
    "company": "Solidigm",
    "title": "Hardware, Electrical Validation and Product Engineering Intern - Validation",
    "loc": "Rancho Cordova, CA",
-   "age": 118,
+   "age": 119,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -4998,7 +4901,7 @@
    "company": "Solidigm",
    "title": "Software Development & Firmware Engineering Intern - Multiple Teams",
    "loc": "Rancho Cordova, CA; Longmont, CO; Sacramento, CA",
-   "age": 118,
+   "age": 119,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5020,7 +4923,7 @@
    "company": "Amazon",
    "title": "Software Development Engineer Intern - Robotics",
    "loc": "Seattle, WA; Nashville, TN; Austin, TX; North Reading, MA; A",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5034,7 +4937,7 @@
    "company": "Marvell",
    "title": "Firmware Engineer Intern",
    "loc": "Santa Clara, CA",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5046,7 +4949,7 @@
    "company": "Marvell",
    "title": "IC Validation Engineer Intern - MS - Multiple Teams",
    "loc": "Irvine, CA; Santa Clara, CA; Westlake Village, CA",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5058,7 +4961,7 @@
    "company": "Marvell",
    "title": "Functional Validation Intern - BS",
    "loc": "Santa Clara, CA; Boise, ID; Westborough, MA",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5070,7 +4973,7 @@
    "company": "Marvell",
    "title": "Firmware Engineer Intern, MS - Summer 2027",
    "loc": "Santa Clara, CA",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5082,7 +4985,7 @@
    "company": "Amazon",
    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
    "loc": "North Reading, Massachusetts, USA",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5096,7 +4999,7 @@
    "company": "Amazon.com Services LLC",
    "title": "Software Development Engineer Intern/Co-Op, ROBOTICS -  2027",
    "loc": "North Reading, Massachusetts, USA",
-   "age": 119,
+   "age": 120,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5110,7 +5013,7 @@
    "company": "Shure",
    "title": "Automated Test Engineer Intern - Hardware",
    "loc": "Niles, IL",
-   "age": 120,
+   "age": 121,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5122,7 +5025,7 @@
    "company": "Shure",
    "title": "Embedded Software Intern",
    "loc": "Niles, IL",
-   "age": 120,
+   "age": 121,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5134,7 +5037,7 @@
    "company": "Shure",
    "title": "Digital Signal Processing Intern",
    "loc": "Niles, IL",
-   "age": 120,
+   "age": 121,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5146,7 +5049,7 @@
    "company": "Apex",
    "title": "Software Engineer Intern - Embedded Systems",
    "loc": "LA",
-   "age": 120,
+   "age": 121,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -5172,7 +5075,7 @@
    "company": "Hewlett Packard Enterprise",
    "title": "Pre-Silicon Diagnostics Intern",
    "loc": "Fort Collins, CO",
-   "age": 120,
+   "age": 121,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5184,7 +5087,7 @@
    "company": "Vermeer",
    "title": "Embedded Software Engineer Intern",
    "loc": "Pella, IA",
-   "age": 122,
+   "age": 123,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5196,7 +5099,7 @@
    "company": "Stanley Black & Decker",
    "title": "Embedded Engineering Summer Intern 2027",
    "loc": "Towson, MD, United States",
-   "age": 122,
+   "age": 123,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5208,39 +5111,11 @@
    "company": "Vermeer",
    "title": "Embedded Software Engineer Internship Summer 2027",
    "loc": "Pella, Iowa, USA - Corporate Office",
-   "age": 122,
+   "age": 123,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
    "fit": [],
-   "gaps": []
-  },
-  {
-   "url": "https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027",
-   "company": "Annapurna Labs (U.S.) Inc. - D63",
-   "title": "ASIC Engineer Intern, Annapurna Labs - 2027",
-   "loc": "Cupertino, California, USA",
-   "age": 127,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C"
-   ],
-   "gaps": []
-  },
-  {
-   "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
-   "company": "Annapurna Labs (U.S.) Inc. - D63",
-   "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
-   "loc": "Austin, Texas, USA",
-   "age": 127,
-   "lane": "embedded",
-   "screen": "ok",
-   "why": [],
-   "fit": [
-    "C"
-   ],
    "gaps": []
   },
   {
@@ -5271,6 +5146,34 @@
    "gaps": [
     "MATLAB/Simulink"
    ]
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10517535/asic-engineer-intern-annapurna-labs-2027",
+   "company": "Annapurna Labs (U.S.) Inc. - D63",
+   "title": "ASIC Engineer Intern, Annapurna Labs - 2027",
+   "loc": "Cupertino, California, USA",
+   "age": 128,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": []
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10517649/cloud-hardware-development-engineer-intern-annapurna-labs-2027",
+   "company": "Annapurna Labs (U.S.) Inc. - D63",
+   "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
+   "loc": "Austin, Texas, USA",
+   "age": 128,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C"
+   ],
+   "gaps": []
   },
   {
    "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
@@ -5334,7 +5237,7 @@
    "company": "NVIDIA",
    "title": "Hardware Engineering Intern",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5353,7 +5256,7 @@
    "company": "NVIDIA",
    "title": "Hardware Physical Design / VLSI Intern",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5372,7 +5275,7 @@
    "company": "NVIDIA",
    "title": "Hardware Verification Intern",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5392,7 +5295,7 @@
    "company": "NVIDIA",
    "title": "Deep Learning Computer Architecture Intern",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5408,7 +5311,7 @@
    "company": "NVIDIA",
    "title": "Hardware Design for Test Intern - DFT",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5426,7 +5329,7 @@
    "company": "NVIDIA",
    "title": "Mixed Signal Design Intern",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5447,7 +5350,7 @@
    "company": "NVIDIA",
    "title": "Autonomous Vehicles and Robotics Intern",
    "loc": "Santa Clara, CA",
-   "age": 135,
+   "age": 136,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5481,7 +5384,7 @@
    "company": "Vertiv",
    "title": "Thermal Engineer Intern - Summer 2027",
    "loc": "Westerville, OH",
-   "age": 144,
+   "age": 145,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -5506,7 +5409,7 @@
    "company": "Rockwell Automation",
    "title": "Embedded Software Engineer Co-op",
    "loc": "Mayfield Heights, OH",
-   "age": 144,
+   "age": 145,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5518,7 +5421,7 @@
    "company": "Vertiv",
    "title": "Test Engineer Intern",
    "loc": "Delaware, OH",
-   "age": 144,
+   "age": 145,
    "lane": "embedded",
    "screen": "no",
    "why": [
@@ -5559,7 +5462,7 @@
    "company": "ByteDance",
    "title": "ASIC Design Engineer Intern - Video Silicon IP",
    "loc": "San Jose, CA",
-   "age": 148,
+   "age": 149,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5577,7 +5480,7 @@
    "company": "ByteDance",
    "title": "GPU/AI Application System Software Engineer Intern - System Technologies and Engineering",
    "loc": "San Jose, CA",
-   "age": 148,
+   "age": 149,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5594,7 +5497,7 @@
    "company": "ByteDance",
    "title": "AI Perception Intern - Pico",
    "loc": "San Jose, CA",
-   "age": 151,
+   "age": 152,
    "lane": "embedded",
    "screen": "ok",
    "why": [],
@@ -5633,7 +5536,7 @@
    "company": "Second Order Effects",
    "title": "Electrical Engineering Intern (Summer 2027)",
    "loc": "El Segundo, CA / Redmond, WA",
-   "age": 166,
+   "age": 167,
    "lane": "embedded",
    "screen": "unread",
    "why": [],
@@ -5810,9 +5713,30 @@
     "MATLAB/Simulink",
     "LabVIEW"
    ]
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
+   "company": "Verkada",
+   "title": "Embedded Software Engineering Intern 2027",
+   "loc": "San Mateo, CA United States",
+   "age": 999,
+   "lane": "embedded",
+   "screen": "ok",
+   "why": [],
+   "fit": [
+    "C",
+    "C++",
+    "embedded",
+    "firmware",
+    "UART/I2C/SPI"
+   ],
+   "gaps": [
+    "Linux kernel/drivers"
+   ]
   }
  ],
  "alerts": [
+  "Qualcomm | Embedded Engineering Internship | not in any source (closed? or a new source is needed)",
   "Analog Devices | Embedded Software Engineer Intern | not in any source (closed? or a new source is needed)",
   "Micron | Firmware Engineer | not in any source (closed? or a new source is needed)",
   "Google | Hardware Engineer | fetched from community-json,relay-direct-google,zapplyjobs but filtered out",
@@ -5851,7 +5775,7 @@
   },
   {
    "company": "Amazon",
-   "found": 141,
+   "found": 140,
    "kept": 27,
    "sources": [
     "community-json",
@@ -5899,11 +5823,10 @@
   },
   {
    "company": "Qualcomm",
-   "found": 23,
-   "kept": 5,
+   "found": 6,
+   "kept": 1,
    "sources": [
-    "community-json",
-    "relay-direct-eightfold"
+    "community-json"
    ],
    "status": "ok"
   },
@@ -5960,7 +5883,7 @@
   {
    "company": "Tesla",
    "found": 52,
-   "kept": 15,
+   "kept": 14,
    "sources": [
     "community-json",
     "zapplyjobs"
@@ -6004,11 +5927,10 @@
   },
   {
    "company": "Samsung",
-   "found": 56,
+   "found": 31,
    "kept": 3,
    "sources": [
     "community-json",
-    "relay-direct-workday",
     "zapplyjobs",
     "zshah101"
    ],
@@ -6099,12 +6021,10 @@
   },
   {
    "company": "TSMC",
-   "found": 2,
+   "found": 0,
    "kept": 0,
-   "sources": [
-    "relay-tsmc"
-   ],
-   "status": "filtered"
+   "sources": [],
+   "status": "no data"
   },
   {
    "company": "MediaTek",
